@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Daily Wellness Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    background: linear-gradient(135deg,#e0f7ff,#ffffff,#f8fbff);
+    color:#0f172a;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* Header */
+header{
+    position:absolute;
+    top:25px;
+    left:40px;
+    font-size:28px;
+    font-weight:700;
+}
+
+/* main content */
+.content{
+    z-index:2;
+}
+
+h1{
+    font-size:60px;
+    font-weight:700;
+}
+
+.tagline{
+    font-size:22px;
+    margin-top:15px;
+    color:#334155;
+}
+
+.desc{
+    font-size:18px;
+    margin-top:25px;
+    line-height:1.8;
+}
+
+/* button */
+button{
+    padding:18px 45px;
+    font-size:18px;
+    margin-top:35px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#38bdf8,#6366f1);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* floating icons background */
+.icon{
+    position:absolute;
+    font-size:60px;
+    opacity:0.15;
+    animation:float 8s infinite ease-in-out;
+    z-index:0;
+}
+
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-40px);}
+    100%{transform:translateY(0px);}
+}
+
+/* icon positions */
+.i1{top:10%; left:8%;}
+.i2{top:25%; right:10%; animation-delay:1s;}
+.i3{bottom:20%; left:12%; animation-delay:2s;}
+.i4{bottom:15%; right:15%; animation-delay:3s;}
+.i5{top:50%; left:45%; animation-delay:4s;}
+.i6{top:70%; right:40%; animation-delay:2s;}
+.i7{top:40%; right:25%; animation-delay:3s;}
+.i8{bottom:35%; left:30%; animation-delay:5s;}
+
+</style>
+</head>
+
+<body>
+
+<header>🌿 Daily Wellness Pro</header>
+
+<!-- floating wellness icons -->
+<div class="icon i1">💧</div>
+<div class="icon i2">🏃</div>
+<div class="icon i3">💪</div>
+<div class="icon i4">🧠</div>
+<div class="icon i5">😴</div>
+<div class="icon i6">🍎</div>
+<div class="icon i7">🧘</div>
+<div class="icon i8">❤️</div>
+
+<div class="content">
+    <h1>Transform Your Life</h1>
+    <div class="tagline">with Daily Wellness</div>
+
+    <div class="desc">
+        Track your water • sleep • steps • workouts<br>
+        Build discipline and become your best version every day.
+    </div>
+
+    <a href="/login/">
+        <button>🚀 Start Your Journey</button>
+    </a>
+</div>
+
+</body>
+</html>
+

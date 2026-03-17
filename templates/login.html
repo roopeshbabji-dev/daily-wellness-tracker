@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wellness Login</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===== FULL BACKGROUND SLIDESHOW ===== */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    background-size:cover;
+    background-position:center;
+    animation:bgslide 28s infinite;
+}
+
+/* BACKGROUND IMAGES */
+@keyframes bgslide{
+
+0%{
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1974&auto=format&fit=crop");
+background-size:cover;
+}
+
+25%{
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1554284126-aa88f22d8b74?q=80&w=1974&auto=format&fit=crop");
+background-size:cover;
+}
+
+50%{
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1974&auto=format&fit=crop");
+background-size:cover;
+}
+
+75%{
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1599058917765-a780eda07a3e?q=80&w=1974&auto=format&fit=crop");
+background-size:cover;
+}
+
+100%{
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1974&auto=format&fit=crop");
+background-size:cover;
+}
+}
+
+/* GLASS LOGIN CARD */
+.login-card{
+    background:rgba(0,0,0,0.55);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+    padding:40px;
+    width:100%;
+    max-width:400px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* INPUT STYLE */
+.form-control{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.4);
+    color:white;
+    border-radius:10px;
+    padding:14px;
+}
+
+.form-control:focus{
+    background:rgba(255,255,255,0.08);
+    color:white;
+    border:1px solid #38bdf8;
+    box-shadow:none;
+}
+
+.form-control::placeholder{
+    color:#ddd;
+}
+
+/* BUTTON */
+.btn-login{
+    background:linear-gradient(90deg,#06b6d4,#3b82f6);
+    border:none;
+    padding:12px;
+    font-weight:bold;
+    font-size:18px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.btn-login:hover{
+    transform:scale(1.05);
+}
+
+/* TITLE */
+.title{
+    font-size:40px;
+    font-weight:600;
+}
+
+.tag{
+    color:#e2e8f0;
+    margin-bottom:25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="text-center mb-4">
+    <div class="title">Wellness Tracker</div>
+    <div class="tag">Track your health. Improve your life.</div>
+</div>
+
+<div class="login-card">
+
+<form method="post">
+{% csrf_token %}
+
+<div class="mb-3">
+    <input type="text" name="username" class="form-control" placeholder="Username" required>
+</div>
+
+<div class="mb-3">
+    <input type="password" name="password" class="form-control" placeholder="Password" required>
+</div>
+
+<div class="d-grid">
+    <button type="submit" class="btn btn-login text-white">Login</button>
+</div>
+
+</form>
+
+<div class="text-center mt-3">
+    New user? 
+    <a href="/register/" class="text-info fw-bold text-decoration-none">Create account</a>
+</div>
+
+</div>
+
+</body>
+</html>
